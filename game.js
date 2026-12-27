@@ -91,6 +91,10 @@
     // Claim this card before any animation starts, even if two taps arrive together.
     opened.add(index);
     turning++;
+    const [first, second] = wishes[index];
+    const ending = document.createElement('b');
+    ending.textContent = second;
+    card.querySelector('.prize').append(first, ending);
     card.setAttribute('aria-disabled', 'true');
     card.classList.add('turning', 'open');
     updateCounter();
@@ -127,17 +131,14 @@
     finish.hidden = true;
     chances.hidden = false;
     updateCounter();
-    wishes.forEach(([first, second], index) => {
+    wishes.forEach((_, index) => {
       const card = $('#card').content.firstElementChild.cloneNode(true);
       const number = index + 1;
       card.setAttribute('aria-label', '抽奖 ' + number);
       card.querySelector('.draw-label b').textContent = number;
       card.querySelector('.prize-no').textContent = '愿望 ' + number;
-      const prize = card.querySelector('.prize');
-      const ending = document.createElement('b');
-      ending.textContent = second;
-      prize.append(first, ending);
-      card.querySelectorAll('img').forEach(image => image.src = 'assets/sheep-' + number + '.webp');
+      card.querySelector('.gift').src = 'assets/gift-' + number + '.webp';
+      card.querySelector('.sheep').src = 'assets/sheep-' + number + '.webp';
       card.addEventListener('click', event => draw(card, index, event));
       deck.append(card);
     });

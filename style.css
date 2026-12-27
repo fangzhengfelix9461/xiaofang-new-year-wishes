@@ -179,19 +179,17 @@ h1 img {
 .stars svg { width: 10.4%; aspect-ratio: 1; transform: rotate(-12deg); }
 .stars svg:nth-child(2) { width: 14%; transform: translateY(-12%); }
 .stars svg:last-child { transform: rotate(12deg); }
-.sheep {
+.gift, .sheep {
   pointer-events: none;
-  width: 83%;
   height: auto;
   aspect-ratio: 1;
-  left: 8.5%;
-  top: 16.2%;
   filter: drop-shadow(0 .021em .005em #aa190738) drop-shadow(0 .015em .017em #9722024a);
 }
-.front .sheep { animation: bob 3.5s ease-in-out infinite; }
-.card:nth-child(2) .sheep { animation-delay: -1.2s; }
-.card:nth-child(3) .sheep { animation-delay: -2.4s; }
-.open .front .sheep, .open .sparkles svg, .open .draw-label::before { animation-play-state: paused; }
+.gift { width: 74%; left: 13%; top: 19.8%; animation: bob 3.5s ease-in-out infinite; }
+.card:nth-child(2) .gift { animation-delay: -1.2s; }
+.card:nth-child(3) .gift { animation-delay: -2.4s; }
+.open .gift, .open .sparkles svg, .open .draw-label::before { animation-play-state: paused; }
+.card:not(.open) .back { visibility: hidden; }
 .sparkles { inset: 0; }
 .sparkles svg {
   position: absolute;

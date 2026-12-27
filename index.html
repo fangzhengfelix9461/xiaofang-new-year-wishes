@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#ffdfab">
+  <meta name="description" content="帮小方满足三个新年愿望。三张卡，三次机会，小杨准备好了吗？">
+  <title>小方新年的三个愿望</title>
+  <link rel="icon" href="assets/icon.png">
+  <link rel="preload" href="assets/kuaile.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <svg width="0" height="0" aria-hidden="true" class="symbols" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+      <linearGradient id="star-gold" x2="0" y2="1">
+        <stop stop-color="#fff8ab"/><stop offset=".46" stop-color="#ffde36"/>
+        <stop offset=".6" stop-color="#ffae09"/><stop offset="1" stop-color="#ff8000"/>
+      </linearGradient>
+      <linearGradient id="thread" x2=".14" y2="1">
+        <stop stop-color="#fff9aa"/><stop offset=".36" stop-color="#ffc243"/>
+        <stop offset=".73" stop-color="#ffed80"/><stop offset="1" stop-color="#fa9d1e"/>
+      </linearGradient>
+      <linearGradient id="red-silk" x2="0" y2="1">
+        <stop stop-color="#ff5230"/><stop offset=".47" stop-color="#e32b14"/><stop offset="1" stop-color="#b50905"/>
+      </linearGradient>
+      <linearGradient id="ruby" x2=".36" y2="1">
+        <stop stop-color="#ff8574"/><stop offset=".35" stop-color="#ff3920"/>
+        <stop offset=".7" stop-color="#f41e12"/><stop offset="1" stop-color="#cb1004"/>
+      </linearGradient>
+      <symbol id="heart" viewBox="0 0 40 38">
+        <path d="M20 35C15 31 2 22 2 12A10 10 0 0 1 20 6 10 10 0 0 1 38 12C38 22 25 31 20 35Z" fill="url(#ruby)" stroke="#aa2f0d" stroke-width="2.4" stroke-linejoin="round"/>
+        <path d="M6 16C4 6 14 4 17 9M24 8Q30 3 34 11" fill="none" stroke="#ffad7a" stroke-width="2.6" stroke-linecap="round"/>
+        <ellipse cx="10.3" cy="10.5" rx="3.8" ry="2.2" transform="rotate(-34 10 10)" fill="white"/>
+        <path d="M20 31Q29 25 33 18" stroke="#ad1e0b" stroke-width="2.5" stroke-linecap="round" fill="none"/>
+      </symbol>
+      <symbol id="star" viewBox="0 0 50 50">
+        <path d="M22 5Q25-1 28 5L33.2 15.6 45.5 17Q51 18 47 22L38 31 40.4 43Q41 48 36 46L25 40 14 46Q9 48 9.8 43L12 31 3 22Q-1 18 4.5 17L16.8 15.6Z" fill="url(#star-gold)" stroke="#fff69e" stroke-width="2.2" stroke-linejoin="round"/>
+        <path d="M25 6V26L17 18 25 6M6 20 25 26 15 29Z" fill="#fff891"/>
+        <path d="M25 26 44 20 35 29 38 43 25 37 12 43Z" fill="#ff9c0e" opacity=".54"/>
+        <path d="m22 12-3 6-7 1" stroke="#fff" stroke-width="3.2" stroke-linecap="round" fill="none"/>
+      </symbol>
+      <symbol id="twinkle" viewBox="0 0 40 48">
+        <path fill="currentColor" d="M20 0C23 19 24 20 40 24 24 28 23 30 20 48 17 30 16 28 0 24 16 20 17 19 20 0Z"/>
+      </symbol>
+      <g id="corner" fill="none" stroke-linejoin="round" stroke-linecap="round">
+        <path d="M9 73V23Q9 9 23 9H74M9 56H28Q37 56 37 47V37H47Q56 37 56 28V9" stroke="#f9c04c" stroke-width="2.4"/>
+        <path d="M9 28H22Q28 28 28 22V9M10 49H22Q28 49 28 43V37H20V42M49 10V22Q49 28 43 28H37V20H42" stroke="#ffdf62" stroke-width="3"/>
+        <path d="m41 49 8-8 8 8-8 8Z" fill="#ffcd55"/>
+      </g>
+      <symbol id="frame" viewBox="0 0 300 412">
+        <rect x="9" y="9" width="282" height="394" rx="18" fill="none" stroke="url(#thread)" stroke-width="2.5"/>
+        <use href="#corner"/><use href="#corner" transform="translate(300 0) scale(-1 1)"/>
+        <use href="#corner" transform="translate(0 412) scale(1 -1)"/><use href="#corner" transform="translate(300 412) scale(-1 -1)"/>
+        <path d="m9 142 4 6-4 6-4-6ZM291 142l4 6-4 6-4-6ZM9 264l4 6-4 6-4-6ZM291 264l4 6-4 6-4-6Z" fill="#ffdc64"/>
+      </symbol>
+      <symbol id="cloud" viewBox="0 0 130 75">
+        <path d="M1 74V33C16 12 39 16 48 27 58 0 103 0 107 34 129 32 136 60 116 74Z" fill="#fb770e" stroke="#ffa826" stroke-width="3"/>
+        <path d="M1 55C24 39 35 59 24 63 13 66 13 51 25 48 48 42 52 71 37 75M42 45C42 24 68 22 68 38 68 51 52 47 56 38M67 24C89 9 111 46 87 51 74 54 76 35 85 40M63 75C70 54 93 51 103 62" fill="none" stroke="#ffb928" stroke-width="3.5" stroke-linecap="round"/>
+      </symbol>
+      <symbol id="scroll" viewBox="0 0 460 70">
+        <path d="M65 15 3 21 22 40 10 63 73 57ZM395 15l62 6-19 19 12 23-63-6Z" fill="#db2912" stroke="#a42509" stroke-width="2.5" stroke-linejoin="round"/>
+        <path d="M13 26 55 22M19 56 56 52M447 26 405 22M441 56 404 52" fill="none" stroke="#ffab28" stroke-width="2"/>
+        <path d="M48 51 73 57 74 40ZM412 51 387 57 386 40Z" fill="#860e08" stroke="#860e08" stroke-width="4" stroke-linejoin="round"/>
+        <path d="M45 10Q230-3 415 10L410 53Q230 44 50 53Z" fill="url(#red-silk)" stroke="#ab1e06" stroke-width="3" stroke-linejoin="round"/>
+        <path d="M47 13Q230 0 413 13M51 49Q230 40 409 49" fill="none" stroke="#ffad33" stroke-width="2"/>
+        <path d="m65 31 7-7 7 7-7 7ZM395 31l-7-7-7 7 7 7Z" fill="#ffe574"/>
+      </symbol>
+    </defs>
+  </svg>
+
+  <button class="sound" id="sound" type="button" aria-pressed="true" aria-label="游戏音效" title="关闭音效">
+    <svg viewBox="0 0 32 32" aria-hidden="true">
+      <path d="M4 12H9L16 6V26L9 20H4Z" fill="currentColor"/>
+      <path class="waves" d="M20 11Q25 16 20 21M24 7Q32 16 24 25"/>
+      <path class="muted" d="m21 12 8 8m0-8-8 8"/>
+    </svg>
+  </button>
+  <main>
+    <header>
+      <h1><img src="assets/title.webp" width="1660" height="361" alt="小方新年的三个愿望" fetchpriority="high" draggable="false"></h1>
+      <p class="ribbon"><svg aria-hidden="true" viewBox="0 0 460 70"><use href="#scroll"/></svg><span>帮小方满足三个新年愿望</span></p>
+    </header>
+    <section class="deck" aria-label="点一张卡牌抽奖"></section>
+    <div class="status">
+      <div class="chances">
+        <i class="line"></i>
+        <span id="remaining">三次抽奖机会</span>
+        <div class="hearts" aria-hidden="true">
+          <svg><use href="#heart"/></svg>
+          <svg><use href="#heart"/></svg>
+          <svg><use href="#heart"/></svg>
+        </div>
+        <i class="line"></i>
+      </div>
+      <div class="finish" hidden>
+        <strong>三碗集齐！小杨，开饭啦！</strong>
+        <button type="button" id="again">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4v6h6M4 9a8.5 8.5 0 1 1 0 7"/></svg>
+          再抽一次
+        </button>
+      </div>
+    </div>
+    <p class="sr" role="status" aria-live="polite" aria-atomic="true"></p>
+    <noscript>请打开浏览器的 JavaScript 功能来翻牌。</noscript>
+  </main>
+
+  <template id="card">
+    <button class="card" type="button">
+      <span class="flip" aria-hidden="true">
+        <span class="side front">
+          <span class="sun"></span>
+          <svg class="cloud l"><use href="#cloud"/></svg>
+          <svg class="cloud r"><use href="#cloud"/></svg>
+          <span class="sparkles">
+            <svg><use href="#twinkle"/></svg><svg><use href="#twinkle"/></svg>
+            <svg><use href="#twinkle"/></svg><svg><use href="#twinkle"/></svg>
+            <svg><use href="#twinkle"/></svg><svg><use href="#twinkle"/></svg>
+          </span>
+          <svg class="frame" preserveAspectRatio="none" viewBox="0 0 300 412"><use href="#frame" width="300" height="412"/></svg>
+          <span class="stars">
+            <svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg>
+          </span>
+          <img class="sheep" alt="" draggable="false">
+          <span class="draw-label"><span>抽奖</span><b></b></span>
+        </span>
+        <span class="side back">
+          <svg class="frame" preserveAspectRatio="none" viewBox="0 0 300 412"><use href="#frame" width="300" height="412"/></svg>
+          <span class="prize-no"></span>
+          <img class="sheep" alt="" draggable="false">
+          <span class="prize"></span>
+        </span>
+      </span>
+    </button>
+  </template>
+  <script src="effects.js"></script>
+  <script src="game.js"></script>
+</body>
+</html>
